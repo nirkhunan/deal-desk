@@ -96,3 +96,16 @@ Credits: 96 → 93 for the three feature prompts (contract check; getting paid; 
 | 8 | Deals list badge | Pass: Lumen Jewels shows Overdue |
 | 9 | Dashboard | **500 Server Error** → fix sent |
 | 10 | Old saved Lumen Jewels card still shows "Agency without naming the brand" | Saved before the flag fix; new reads shouldn't show it. Re-check on a fresh read |
+
+## 2026-12-03 — Live app (published), signed out
+URL: https://app-499fd.d0965.app.bluehost.ai — Bluehost shows "Published".
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | Home page | Pass: "Your brand deals, in one place.", 3-step setup, Sign in / Create account |
+| 2 | /login and /register | Pass: forms render (no account created in this test) |
+| 3 | /deals while signed out | Pass: redirects to sign-in |
+| 4 | /admin (owner dashboard) | Pass: redirects to its own sign-in |
+| 5 | Brand's public invoice page + "Pay now" | Not tested: the share link sits behind sign-in. Open an invoice's share link in a private window to check |
+
+- Anyone who signs up on the live app uses our Anthropic key. Set a monthly spending limit in the Anthropic console before sharing the link.

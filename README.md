@@ -58,7 +58,7 @@ Results are in [`docs/TESTING-LOG.md`](docs/TESTING-LOG.md).
 
 ## Try it
 
-- **Live app:** https://app-499fd.d0965.app.bluehost.ai (works once published from the Bluehost dashboard). Create an account, finish the 3-step profile and paste a brand DM.
+- **Live app:** https://app-499fd.d0965.app.bluehost.ai (published). Create an account, finish the 3-step profile and paste a brand DM.
 - **Demo videos:** in [`video/`](video/), once recorded.
 
 ## About the source code
