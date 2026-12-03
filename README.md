@@ -51,11 +51,16 @@ Results are in [`docs/TESTING-LOG.md`](docs/TESTING-LOG.md).
 | [`docs/07-testing-plan.md`](docs/07-testing-plan.md) | How every phase is tested |
 | [`docs/08-bluehost-prompts.md`](docs/08-bluehost-prompts.md) | The prompts used to build it on Bluehost AI App Builder, in order |
 | [`docs/09-test-fixtures.md`](docs/09-test-fixtures.md) | Test briefs, contracts, DMs and expected results |
+| [`docs/10-prompts-as-sent.md`](docs/10-prompts-as-sent.md) | The v2 prompts and fixes exactly as sent |
 | [`docs/TESTING-LOG.md`](docs/TESTING-LOG.md) | What was built, what was tested and what broke |
 | [`docs/vibeathon.md`](docs/vibeathon.md) | Event plan and the two 1-minute video scripts |
 | `video/` | Demo videos (added after recording) |
 
 ## Try it
 
-- **Live app:** link added once published.
+- **Live app:** https://app-499fd.d0965.app.bluehost.ai (works once published from the Bluehost dashboard). Create an account, finish the 3-step profile and paste a brand DM.
 - **Demo videos:** in [`video/`](video/), once recorded.
+
+## About the source code
+
+Deal Desk was built entirely by prompting the Bluehost AI App Builder (it generated a Laravel app). Bluehost doesn't offer a code export or a GitHub connection yet, so this repo holds everything we wrote ourselves: the product spec, the exact build prompts, the test fixtures and the testing log. With [`docs/08-bluehost-prompts.md`](docs/08-bluehost-prompts.md), Prompt V1 in [`docs/vibeathon.md`](docs/vibeathon.md) and the v2 prompts in [`docs/10-prompts-as-sent.md`](docs/10-prompts-as-sent.md) you can rebuild it from scratch.

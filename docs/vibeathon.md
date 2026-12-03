@@ -1,7 +1,7 @@
 # Vibeathon plan — Small Business AI Builder Tour, New York
 
 **Team:** Bhroovi Gupta, Nirkhunan Kuppuram
-**Entry needs:** a build on Bluehost AI Builder (Lite: 30 days free with code `AIBTOUR30`), a **1-minute demo video (MP4)** shared from Google Drive or OneDrive with "anyone with the link can view" and downloads allowed, the application form, and attending the event in person.
+**Entry needs:** a build on Bluehost AI Builder (Lite: 30 days free with the event code), a **1-minute demo video (MP4)** shared from Google Drive or OneDrive with "anyone with the link can view" and downloads allowed, the application form, and attending the event in person.
 
 ## What changes from the PRDs
 
@@ -29,7 +29,7 @@ Saved below as **Prompt V1**. It adds: Deals list → "New deal from a message" 
 Needs from you before it works:
 1. **An AI key** (Claude or OpenAI) added by you in Bluehost under **Settings → Secrets**. I can't enter keys.
 2. **Bhroovi's numbers** for the demo profile: Instagram followers and rough engagement rate (and TikTok/YouTube if any).
-3. **Credits:** the free plan gives 5 a day. Applying `AIBTOUR30` for Lite (100 credits) is yours to do in Bluehost billing.
+3. **Credits:** the free plan gives 5 a day. Applying the event code for Lite (100 credits) is yours to do in Bluehost billing.
 
 ### Prompt V1 — the demo slice
 ```
@@ -72,3 +72,23 @@ Record on a phone-size Preview (or the published app on a phone) with screen rec
 - **What Bluehost AI Builder did best:** *(fill in after the build. So far: it answered our capability questions honestly before building, and set up accounts, roles and the dashboard from one plain-English prompt.)*
 
 Name, last name and email are yours to enter; please submit the form yourselves.
+
+## Two videos
+
+- **v1 — the DM moment (60 s):** the script above. Records on the current app; nothing in that flow changes in v2.
+- **v2 — the whole deal, from first DM to getting paid (60 s, the thesis demo):** script below. Records once contract check, invoices, the Today list and the dashboard are tested.
+
+### v2 script (60 seconds)
+
+| Time | Screen | Voice-over |
+| --- | --- | --- |
+| 0:00–0:06 | Brand DM in Instagram | "Brands DM me every week. Getting paid fairly, and on time, is the hard part." |
+| 0:06–0:16 | Paste the jewelry DM → card + quote $475 / $575 / $750 | "Deal Desk reads the DM: 1 Reel, 4 Stories, 30 days exclusive, same-day shoot. It prices it from my numbers." |
+| 0:16–0:28 | Paste their contract → HIGH flags: paid in 90 days, usage forever, free paid ads | "Their contract pays in 90 days and keeps my content forever. Deal Desk flags it in plain English, not legal advice." |
+| 0:28–0:35 | "Add to my reply" ×2 → counter-offer draft | "One tap adds my asks to a counter-offer: paid in 30 days, usage limited." |
+| 0:35–0:43 | Agreed → invoice, "Pay up front" → brand's pay page | "Once we agree, the brand gets a pay-up-front invoice before I post." |
+| 0:43–0:52 | Second brand, Demo date jumps 31 days → Today list, day-30 reminder | "If a brand pays after delivery and goes quiet, Deal Desk drafts every reminder, up to day 30." |
+| 0:52–0:58 | Dashboard: earned, owed, overdue | "Everything I've earned, am owed, and is overdue, ready for tax time." |
+| 0:58–1:00 | Logo | "Deal Desk. From first DM to getting paid." |
+
+Honest notes for v2: the app doesn't hold money (escrow needs a licensed payments partner; it's the next step). Freelancer-law wording stays off unless a lawyer confirms creators are covered.

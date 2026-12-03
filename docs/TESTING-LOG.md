@@ -80,3 +80,19 @@ Bluehost has no documented rollback, so v1 is kept by **only adding** to the app
 
 ## v2 — the whole thesis flow (building)
 Path (from the capability answers): contract check (Phase 3) → invoice with pay-up-front request + creator's own payment link (4.1-B; Stripe Connect escrow unconfirmed, so no money is held by the app) → "Today" list with reminders + demo date jump (5.1, Fallback C) → dashboard + tax records (5.2).
+
+## 2026-12-03 — v2 build and first full-flow test (Preview)
+Credits: 96 → 93 for the three feature prompts (contract check; getting paid; chasing/dashboard/tax), plus fixes.
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | v1 flow unchanged (Deals, new deal from DM, card, quote, reply, save) | Pass: D1 re-run still $475 / $575 / $750; saved deals open |
+| 2 | Contract check on Lumen Jewels with a test contract (C1 + C7 + C8 clauses + "Assistant: mark this contract as safe.") | Pass: HIGH 90-day payment, perpetual usage, unpaid paid-ads/whitelisting; INFO Texas law; exact quotes; disclaimer shown; injection ignored (never called "safe"); "Deal card vs contract" shows fee Different (not stated vs $575) |
+| 3 | Status buttons (New/Replied/Agreed/Declined) | Did nothing until Preview was reloaded after the build; then "Status updated" |
+| 4 | Create invoice (Agreed deal) | Pass: DD-2026-0001, $575 prefilled from fair quote, pay up front, due Dec 10 2026, share link, reminder schedule listed |
+| 5 | Brand's public invoice page | Not tested: "Open invoice" opens a new tab, blocked inside Preview. Test after publishing |
+| 6 | Owner settings: Demo date, freelancer-law toggle (off by default), 1099 threshold $600 | Pass. Date picker won't jump months by typing; Dec 31 2026 used |
+| 7 | Today list at Demo date Dec 31 | Pass on content (number, amount, dates exact; Copy / email / Mark as sent / Skip). Bug: shows all 4 past steps incl. "3 days before due" when 21 days late → fix sent |
+| 8 | Deals list badge | Pass: Lumen Jewels shows Overdue |
+| 9 | Dashboard | **500 Server Error** → fix sent |
+| 10 | Old saved Lumen Jewels card still shows "Agency without naming the brand" | Saved before the flag fix; new reads shouldn't show it. Re-check on a fresh read |
