@@ -92,3 +92,20 @@ Name, last name and email are yours to enter; please submit the form yourselves.
 | 0:58–1:00 | Logo | "Deal Desk. From first DM to getting paid." |
 
 Honest notes for v2: the app doesn't hold money (escrow needs a licensed payments partner; it's the next step). Freelancer-law wording stays off unless a lawyer confirms creators are covered.
+
+## Form answers (final, Fluence) — 2026-12-03
+
+**1. "How it should work": our vision with another week**
+Fluence should replace guessing with real numbers. With another week we would:
+- **Price on real rates, not a formula.** Creators opt in to share their deal outcomes anonymously (platform, niche, follower range, what they asked for and what they got). That fixes the core problem, which is that nobody shares rates.
+- **Hold the money.** Brands pay up front into escrow through a licensed payments partner (Stripe Connect), and the money goes to the creator once the post goes live. Today Fluence only links to the creator's own payment link.
+- **Connect Instagram, TikTok and YouTube** through their official APIs, with the creator's permission, so the real follower and engagement numbers and the brand DMs come in on their own instead of by screenshot.
+- **Check full contracts.** Upload a PDF or Word file and check it clause by clause against a checklist reviewed by a lawyer, including New York's Freelance Isn't Free rules once a lawyer confirms they cover creators.
+- **Send the reminders.** After the creator approves a reminder, Fluence emails the brand on schedule; today the creator copies and sends it.
+- **Pilot it** with 10 New York creators, and track how many deals end at or above their fair price and how quickly they get paid.
+
+**2. What did the Bluehost AI Builder do best?**
+- **It was honest before building.** We asked what it could and couldn't do, and it told us plainly. Stripe Connect payouts were "not sure" and there was no always-on scheduler. That let us design around both: we link to the creator's own payment link, and reminders sit on a "Today" list.
+- **It went from plain English to a real app.** A full app with accounts, private records, an owner dashboard and AI features came from plain-English prompts, with no code from us.
+- **It added without breaking.** We grew the app from a one-screen demo (reading a DM and quoting a price) to the whole deal: contract check, invoices, reminders, a dashboard and negotiation. Each time we said "only add", and it kept the earlier flow working.
+- **It fixed bugs from a description.** We described what went wrong and it found the real cause. One example: the deal page was crashing because a quote was saved in the wrong shape. It also added an "AI problems" page so failures show their cause.
