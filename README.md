@@ -1,0 +1,61 @@
+# Deal Desk
+
+**An AI deal desk that gets creators paid fairly and on time, from first DM to getting paid.**
+
+Built by Bhroovi Gupta and Nirkhunan Kuppuram for the Small Business AI Builder Tour Vibeathon (New York, December 2026), on the [Bluehost AI App Builder](https://www.bluehost.com/ai-app-builder).
+
+## The problem
+
+NYC creators who run their own brand deals, with no manager:
+
+1. **Underprice**, because rates are hidden.
+2. **Sign contracts they haven't fully read**: payment terms, usage rights, exclusivity.
+3. **Wait weeks or months to be paid.**
+
+Plenty of tools cover the ends of a deal (finding brands, a media kit). The gap is in the middle: reading the brief, pricing it, checking the contract and chasing the money, all in one flow.
+
+## What it does
+
+| Step | What Deal Desk does |
+| --- | --- |
+| 1. A brand DMs you | Paste the DM. Deal Desk finds the agency, brand and contact, the deliverables, the deal type (paid, gifted or unclear) and the terms, each with the exact words they came from. |
+| 2. Red flags | It flags no fee stated, long or vague exclusivity, same-day posting, reviews in exchange for freebies, and missing deliverables or dates. It also lists what to ask the brand. |
+| 3. Your quote | A low / fair / high quote from your followers and engagement, worked out by a fixed formula (not the AI), with every step of the price shown. It's labelled as an early estimate. |
+| 4. Your reply | A Friendly, Direct or Firm reply with your number. It asks for what's missing and offers content only when the brand wants reviews. Nothing is ever sent for you. |
+| 5. Contract check | Paste the contract. It flags clauses such as payment in 90 days, usage forever and unpaid ads/whitelisting, sorted by severity with the exact words. "Add to my reply" turns them into a counter-offer. It's a plain-language check, not legal advice. |
+| 6. Getting paid | Invoices, with "pay up front (before I post)" as the default and a public pay page using your own payment link. Deals are marked Invoiced, Paid or Overdue. |
+| 7. Chasing and records | A "Today" list of drafted payment reminders, plus a dashboard of earned, owed and overdue money and per-brand tax records. |
+
+### Tested on real DMs
+
+Three real brand DMs from Bhroovi's Instagram (anonymised in [`docs/09-test-fixtures.md`](docs/09-test-fixtures.md)):
+
+- A jewelry brand via an agency asking her to "share the commercials".
+- A restaurant offering a free meal for a Reel, a Story and reviews.
+- A wellness studio offering a free session with no details.
+
+Results are in [`docs/TESTING-LOG.md`](docs/TESTING-LOG.md).
+
+## What's honest about v1
+
+- **The app doesn't hold money.** True pay-up-front escrow needs a licensed payments partner (for example, Stripe Connect). That's the next step; for now the brand pays through the creator's own payment link.
+- **The quote formula uses placeholder rates.** They aren't market data yet. Real rates come from creator interviews and, over time, from the deals themselves.
+- **Freelancer-law wording is off by default.** It stays off until a lawyer confirms whether influencers are covered by New York's Freelance Isn't Free laws.
+
+## In this repo
+
+| Path | What it is |
+| --- | --- |
+| [`docs/00-overview.md`](docs/00-overview.md) | Product overview: customer, phases, rules, data model |
+| [`docs/01`–`06`](docs/) | One PRD per phase, from foundations to chasing, dashboard and tax |
+| [`docs/07-testing-plan.md`](docs/07-testing-plan.md) | How every phase is tested |
+| [`docs/08-bluehost-prompts.md`](docs/08-bluehost-prompts.md) | The prompts used to build it on Bluehost AI App Builder, in order |
+| [`docs/09-test-fixtures.md`](docs/09-test-fixtures.md) | Test briefs, contracts, DMs and expected results |
+| [`docs/TESTING-LOG.md`](docs/TESTING-LOG.md) | What was built, what was tested and what broke |
+| [`docs/vibeathon.md`](docs/vibeathon.md) | Event plan and the two 1-minute video scripts |
+| `video/` | Demo videos (added after recording) |
+
+## Try it
+
+- **Live app:** link added once published.
+- **Demo videos:** in [`video/`](video/), once recorded.
